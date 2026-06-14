@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>好医匠 - 官方店铺</title>
+    <title>好医匠 - 蛟泷得水课程</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -11,60 +11,243 @@
             background: #f5f5f5;
             padding: 20px;
         }
-        .container { max-width: 1200px; margin: 0 auto; }
+        .container { max-width: 1400px; margin: 0 auto; }
         h1 { text-align: center; margin-bottom: 10px; color: #333; }
         .sub { text-align: center; color: #666; margin-bottom: 30px; }
-        .products { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .category {
+            margin-bottom: 40px;
+        }
+        .category-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #0070ba;
+            border-left: 4px solid #0070ba;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+        }
         .product {
             background: white;
-            border-radius: 12px;
-            padding: 20px;
-            width: 250px;
+            border-radius: 16px;
+            padding: 24px;
             box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+            position: relative;
         }
-        .product h3 { margin: 15px 0 10px; color: #333; }
-        .price { font-size: 24px; color: #0070ba; font-weight: bold; margin: 10px 0; }
-        .desc { color: #666; font-size: 14px; margin-bottom: 15px; }
+        .product:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .product-icon { font-size: 40px; margin-bottom: 12px; }
+        .product h3 { font-size: 18px; margin-bottom: 8px; color: #333; }
+        .price { 
+            font-size: 28px; 
+            color: #0070ba; 
+            font-weight: bold; 
+            margin: 12px 0;
+        }
+        .price-note {
+            font-size: 12px;
+            color: #999;
+            margin-top: -8px;
+            margin-bottom: 12px;
+        }
+        .desc { color: #666; font-size: 14px; line-height: 1.5; margin-bottom: 12px; }
+        .features {
+            list-style: none;
+            margin: 12px 0;
+            padding: 0;
+        }
+        .features li {
+            font-size: 13px;
+            color: #555;
+            padding: 4px 0;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .features li::before {
+            content: "✓";
+            color: #0070ba;
+            font-weight: bold;
+        }
+        .badge {
+            display: inline-block;
+            background: #0070ba;
+            color: white;
+            font-size: 11px;
+            padding: 4px 10px;
+            border-radius: 20px;
+            margin-top: 12px;
+        }
+        .badge.hot { background: #e67e22; }
+        .badge.vip { background: #9b59b6; }
+        .badge.limited { background: #e74c3c; }
+        .badge.custom { background: #1abc9c; }
         .contact {
             text-align: center;
             margin-top: 40px;
-            padding: 20px;
+            padding: 24px;
             background: white;
-            border-radius: 12px;
+            border-radius: 16px;
             color: #666;
         }
         .contact a { color: #0070ba; text-decoration: none; }
+        .note {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #999;
+        }
+        hr {
+            margin: 20px 0;
+            border: none;
+            border-top: 1px solid #ddd;
+        }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>🏥 好医匠</h1>
-        <p class="sub">专业医疗健康服务 · 品质保障</p>
-        
-        <div class="products">
-            <div class="product">
-                <div style="font-size: 48px;">🩺</div>
-                <h3>健康咨询</h3>
-                <div class="price">$29.99</div>
-                <div class="desc">专业医生在线咨询，快速解答健康疑问</div>
-            </div>
-            <div class="product">
-                <div style="font-size: 48px;">📋</div>
-                <h3>健康评估</h3>
-                <div class="price">$49.99</div>
-                <div class="desc">全面健康风险评估，个性化建议方案</div>
-            </div>
-            <div class="product">
-                <div style="font-size: 48px;">💊</div>
-                <h3>用药指导</h3>
-                <div class="price">$19.99</div>
-                <div class="desc">专业药师用药指导，安全有效</div>
+        <h1>🏊 蛟泷得水 · 实战课程</h1>
+        <p class="sub">专业交易培训 · 实战体系 · 蛟泷得水7.0</p>
+
+        <!-- 个人/观摩课程 -->
+        <div class="category">
+            <div class="category-title">📖 个人/观摩课程</div>
+            <div class="products">
+                <div class="product">
+                    <div class="product-icon">👁️</div>
+                    <h3>蛟泷得水7.0 观摩</h3>
+                    <div class="price">$550</div>
+                    <div class="price-note">观摩学习</div>
+                    <ul class="features">
+                        <li>全程实战观摩</li>
+                        <li>策略思路学习</li>
+                        <li>适合初步了解</li>
+                    </ul>
+                </div>
+
+                <div class="product">
+                    <div class="product-icon">👤</div>
+                    <h3>二人组 · 个人报名 标准版</h3>
+                    <div class="price">$2,250</div>
+                    <ul class="features">
+                        <li>双人组队学习</li>
+                        <li>标准课程体系</li>
+                        <li>社群答疑支持</li>
+                    </ul>
+                </div>
+
+                <div class="product">
+                    <div class="product-icon">⭐</div>
+                    <h3>二人组 · 个人报名 升级版</h3>
+                    <div class="price">$2,700</div>
+                    <div class="price-note">含破裂模型</div>
+                    <ul class="features">
+                        <li>双人组队学习</li>
+                        <li>包含破裂模型</li>
+                        <li>进阶策略指导</li>
+                    </ul>
+                    <div class="badge hot">热门推荐</div>
+                </div>
             </div>
         </div>
-        
+
+        <!-- 双人组队课程 -->
+        <div class="category">
+            <div class="category-title">👥 双人组队课程</div>
+            <div class="products">
+                <div class="product">
+                    <div class="product-icon">👥</div>
+                    <h3>二人组 · 双人同报 标准版</h3>
+                    <div class="price">$3,600</div>
+                    <div class="price-note">两人总价</div>
+                    <ul class="features">
+                        <li>两人组队学习</li>
+                        <li>标准课程体系</li>
+                        <li>团队协作实战</li>
+                    </ul>
+                </div>
+
+                <div class="product">
+                    <div class="product-icon">💎</div>
+                    <h3>二人组 · 双人同报 升级版</h3>
+                    <div class="price">$4,500</div>
+                    <div class="price-note">两人总价 · 含破裂模型</div>
+                    <ul class="features">
+                        <li>两人组队学习</li>
+                        <li>包含破裂模型</li>
+                        <li>完整策略体系</li>
+                    </ul>
+                    <div class="badge limited">含破裂模型</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 三人组队课程 -->
+        <div class="category">
+            <div class="category-title">👨‍👨‍👦 三人组队课程</div>
+            <div class="products">
+                <div class="product">
+                    <div class="product-icon">👥➕</div>
+                    <h3>三人操作组</h3>
+                    <div class="price">$1,500</div>
+                    <div class="price-note">三人总价</div>
+                    <ul class="features">
+                        <li>三人组队实战</li>
+                        <li>团队协作交易</li>
+                        <li>专属策略支持</li>
+                    </ul>
+                    <div class="badge">超高性价比</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VIP定制课程 -->
+        <div class="category">
+            <div class="category-title">👑 VIP专属课程</div>
+            <div class="products">
+                <div class="product">
+                    <div class="product-icon">👑</div>
+                    <h3>VIP跟学版</h3>
+                    <div class="price">$4,500</div>
+                    <ul class="features">
+                        <li>一对一跟学指导</li>
+                        <li>实时策略推送</li>
+                        <li>优先答疑服务</li>
+                    </ul>
+                    <div class="badge vip">VIP专属</div>
+                </div>
+
+                <div class="product">
+                    <div class="product-icon">🔧</div>
+                    <h3>VIP自研 & 定制版</h3>
+                    <div class="price">$4,500+</div>
+                    <div class="price-note">需咨询定制</div>
+                    <ul class="features">
+                        <li>个性化策略定制</li>
+                        <li>专属模型开发</li>
+                        <li>深度一对一服务</li>
+                    </ul>
+                    <div class="badge custom">需咨询</div>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
         <div class="contact">
-            📧 联系方式：<a href="mailto:haoyijiang001@163.com">haoyijiang001@163.com</a>
+            📧 业务咨询：<a href="mailto:haoyijiang001@163.com">haoyijiang001@163.com</a><br>
+            💬 客服响应时间：工作日 9:00-18:00<br>
+            📱 更多定制方案及团体报价，欢迎邮件咨询
+        </div>
+        <div class="note">
+            * VIP自研&定制版价格需根据具体需求评估，请发送邮件获取详细报价<br>
+            * 所有价格以美金(USD)结算
         </div>
     </div>
 
