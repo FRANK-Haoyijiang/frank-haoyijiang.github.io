@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>好医匠 - 官方店铺</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        h1 { text-align: center; margin-bottom: 10px; color: #333; }
+        .sub { text-align: center; color: #666; margin-bottom: 30px; }
+        .products { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .product {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            width: 250px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .product h3 { margin: 15px 0 10px; color: #333; }
+        .price { font-size: 24px; color: #0070ba; font-weight: bold; margin: 10px 0; }
+        .desc { color: #666; font-size: 14px; margin-bottom: 15px; }
+        .contact {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: white;
+            border-radius: 12px;
+            color: #666;
+        }
+        .contact a { color: #0070ba; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏥 好医匠</h1>
+        <p class="sub">专业医疗健康服务 · 品质保障</p>
+        
+        <div class="products">
+            <div class="product">
+                <div style="font-size: 48px;">🩺</div>
+                <h3>健康咨询</h3>
+                <div class="price">$29.99</div>
+                <div class="desc">专业医生在线咨询，快速解答健康疑问</div>
+            </div>
+            <div class="product">
+                <div style="font-size: 48px;">📋</div>
+                <h3>健康评估</h3>
+                <div class="price">$49.99</div>
+                <div class="desc">全面健康风险评估，个性化建议方案</div>
+            </div>
+            <div class="product">
+                <div style="font-size: 48px;">💊</div>
+                <h3>用药指导</h3>
+                <div class="price">$19.99</div>
+                <div class="desc">专业药师用药指导，安全有效</div>
+            </div>
+        </div>
+        
+        <div class="contact">
+            📧 联系方式：<a href="mailto:haoyijiang001@163.com">haoyijiang001@163.com</a>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const status = urlParams.get('payment_status');
+            const token = urlParams.get('token');
+            
+            if (status === 'completed' || token) {
+                const appScheme = 'haoyijiang://paypalpay?status=success';
+                window.location.href = appScheme;
+                
+                setTimeout(function() {
+                    var tip = document.createElement('div');
+                    tip.style.cssText = 'position:fixed;bottom:20px;left:20px;right:20px;background:#0070ba;color:white;padding:12px;border-radius:8px;text-align:center;z-index:9999;';
+                    tip.innerHTML = '⚠️ 如果 App 未自动打开，请手动打开好医匠小程序完成订单确认';
+                    document.body.appendChild(tip);
+                }, 3000);
+            }
+        })();
+    </script>
+</body>
+</html>
