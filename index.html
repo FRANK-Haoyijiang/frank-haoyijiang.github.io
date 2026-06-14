@@ -9,11 +9,14 @@
         h1 { color: #0070ba; text-align: center; }
         .sub { text-align: center; color: #666; margin-bottom: 30px; }
         .products { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
-        .product { background: white; border-radius: 12px; padding: 20px; width: 300px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .product { background: white; border-radius: 12px; padding: 20px; width: 340px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
         .price { font-size: 28px; color: #0070ba; font-weight: bold; }
-        .eng { font-size: 12px; color: #999; margin-top: 5px; }
+        .price-unit { font-size: 14px; color: #e67e22; font-weight: normal; }
+        .zh { font-size: 14px; color: #333; margin-top: 8px; }
+        .en { font-size: 12px; color: #999; margin-top: 4px; }
         .contact { text-align: center; margin-top: 40px; padding: 20px; background: white; border-radius: 12px; }
         hr { margin: 30px 0; border: none; border-top: 1px solid #ddd; }
+        .badge { display: inline-block; background: #0070ba; color: white; font-size: 11px; padding: 3px 8px; border-radius: 15px; margin-bottom: 8px; }
     </style>
 </head>
 <body>
@@ -25,60 +28,84 @@
         <hr>
 
         <div class="products">
+            <!-- 1 蛟泷得水7.0 观摩 -->
             <div class="product">
+                <div class="badge">个人课程 / Individual Course</div>
                 <h3>蛟泷得水7.0 观摩</h3>
-                <div class="eng">Jiao Long De Shui 7.0 Observation</div>
-                <div class="price">$550</div>
-                <p>全程实战观摩<br><span class="eng">Full course observation</span></p>
+                <div class="en">Jiao Long De Shui 7.0 Observation</div>
+                <div class="price">$550 <span class="price-unit">/ 每人 / per person</span></div>
+                <div class="zh">全程实战观摩</div>
+                <div class="en">Full course observation</div>
             </div>
 
+            <!-- 2 三人操作组 -->
             <div class="product">
+                <div class="badge">个人课程 / Individual Course</div>
                 <h3>三人操作组</h3>
-                <div class="eng">3-Person Team</div>
-                <div class="price">$1,500</div>
-                <p>三人组队学习<br><span class="eng">Team of 3 learning</span></p>
+                <div class="en">3-Person Operation Team</div>
+                <div class="price">$1,500 <span class="price-unit">/ 每人 / per person</span></div>
+                <div class="zh">三人组队学习 · 个人报名</div>
+                <div class="en">Individual registration for team learning</div>
             </div>
 
+            <!-- 3 二人组·个人报名 标准版 -->
             <div class="product">
-                <h3>二人组 · 个人报名 标准版</h3>
-                <div class="eng">2-Person Group · Individual Standard</div>
-                <div class="price">$2,250</div>
-                <p>双人组队学习<br><span class="eng">Standard course</span></p>
+                <div class="badge">二人组·个人报名 / 2-Person Individual</div>
+                <h3>标准版</h3>
+                <div class="en">Standard Version</div>
+                <div class="price">$2,250 <span class="price-unit">/ 每人 / per person</span></div>
+                <div class="zh">双人组队学习</div>
+                <div class="en">Standard course, team of 2 learning</div>
             </div>
 
+            <!-- 4 二人组·个人报名 升级版 -->
             <div class="product">
-                <h3>二人组 · 个人报名 升级版</h3>
-                <div class="eng">2-Person Group · Individual Pro</div>
-                <div class="price">$2,700</div>
-                <p>含破裂模型<br><span class="eng">Includes Breakout Model</span></p>
+                <div class="badge">二人组·个人报名 / 2-Person Individual</div>
+                <h3>升级版（含破裂模型）</h3>
+                <div class="en">Pro Version (with Breakout Model)</div>
+                <div class="price">$2,700 <span class="price-unit">/ 每人 / per person</span></div>
+                <div class="zh">含破裂模型</div>
+                <div class="en">Includes Breakout Model</div>
             </div>
 
+            <!-- 5 二人组·双人同报 标准版 -->
             <div class="product">
-                <h3>二人组 · 双人同报 标准版</h3>
-                <div class="eng">2-Person Group · Duo Standard</div>
-                <div class="price">$3,600</div>
-                <p>两人总价<br><span class="eng">Total for 2 persons</span></p>
+                <div class="badge">二人组·双人同报 / 2-Person Duo</div>
+                <h3>标准版</h3>
+                <div class="en">Standard Version</div>
+                <div class="price">$3,600 <span class="price-unit">/ 每组 / per team</span></div>
+                <div class="zh">两人总价</div>
+                <div class="en">Total for 2 persons</div>
             </div>
 
+            <!-- 6 二人组·双人同报 升级版 -->
             <div class="product">
-                <h3>二人组 · 双人同报 升级版</h3>
-                <div class="eng">2-Person Group · Duo Pro</div>
-                <div class="price">$4,500</div>
-                <p>两人总价 · 含破裂模型<br><span class="eng">Total for 2 · Includes Breakout Model</span></p>
+                <div class="badge">二人组·双人同报 / 2-Person Duo</div>
+                <h3>升级版（含破裂模型）</h3>
+                <div class="en">Pro Version (with Breakout Model)</div>
+                <div class="price">$4,500 <span class="price-unit">/ 每组 / per team</span></div>
+                <div class="zh">两人总价 · 含破裂模型</div>
+                <div class="en">Total for 2 persons, includes Breakout Model</div>
             </div>
 
+            <!-- 7 VIP 跟学版 -->
             <div class="product">
+                <div class="badge">VIP课程 / VIP Course</div>
                 <h3>VIP 跟学版</h3>
-                <div class="eng">VIP Follow-Along</div>
-                <div class="price">$4,500</div>
-                <p>一对一跟学指导<br><span class="eng">1-on-1 guidance</span></p>
+                <div class="en">VIP Follow-Along</div>
+                <div class="price">$4,500 <span class="price-unit">/ 每人 / per person</span></div>
+                <div class="zh">一对一跟学指导</div>
+                <div class="en">1-on-1 guidance</div>
             </div>
 
+            <!-- 8 VIP 自研 & 定制版 -->
             <div class="product">
+                <div class="badge">VIP课程 / VIP Course</div>
                 <h3>VIP 自研 & 定制版</h3>
-                <div class="eng">VIP Custom & Self-Study</div>
-                <div class="price">$4,500+</div>
-                <p>需咨询定制<br><span class="eng">Contact for custom pricing</span></p>
+                <div class="en">VIP Custom & Self-Study</div>
+                <div class="price">$4,500+ <span class="price-unit">/ 每人 / per person</span></div>
+                <div class="zh">需咨询定制</div>
+                <div class="en">Contact for custom pricing</div>
             </div>
         </div>
 
@@ -87,7 +114,7 @@
         <div class="contact">
             📧 邮箱 / Email：<a href="mailto:haoyijiang001@163.com">haoyijiang001@163.com</a><br>
             🏢 苏州医匠信息科技有限公司<br>
-            <span class="eng">Suzhou HaoYiJiang Information Technology Co., Ltd.</span>
+            <span class="en">Suzhou HaoYiJiang Information Technology Co., Ltd.</span>
         </div>
     </div>
 
